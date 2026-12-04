@@ -161,7 +161,15 @@ This repository follows the [Cologne tooling-repo taxonomy](https://github.com/s
 This repository contains both source code and dictionary/data files, licensed separately (dual-license approved 2026-06-18):
 
 - **Source code** (`*.py`, `*.php`, `*.js`, `*.sh`) is licensed under the **GNU General Public License v3.0** — see [`licenses/GPL-3.0.txt`](https://github.com/sanskrit-lexicon/csl-homepage/blob/main/licenses/GPL-3.0.txt).
-- **Dictionary and data files** are licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)** — see [`LICENSE`](https://github.com/sanskrit-lexicon/csl-homepage/blob/main/LICENSE).
+- **Documentation, original content and site assets** are licensed under
+  **Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)** —
+  see [`LICENSE`](https://github.com/sanskrit-lexicon/csl-homepage/blob/main/LICENSE).
+- **Dictionary data** (the sample dictionary displays under `ap_pd_samples/`) is
+  **not** licensed by this repository: each dictionary's license, attribution and
+  citation terms are stated in its own header file in
+  [`csl-orig`](https://github.com/sanskrit-lexicon/csl-orig), at
+  `v02/<code>/<code>header.xml`. Those terms vary from dictionary to dictionary
+  and may change.
 
 The Cologne university seal and CLARIN logo are third-party assets — see [`NOTICE`](https://github.com/sanskrit-lexicon/csl-homepage/blob/main/NOTICE).
 
