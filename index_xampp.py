@@ -562,7 +562,7 @@ def index01(filein,fileout):
 <html>
 <head>
  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
- <title>IITS Koeln </title>
+ <title>Cologne Sanskrit Dictionaries | IITS Koeln</title>
  <link type="text/css" rel="stylesheet" href="csl-homepage/Cologne.css" />
 <script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
  <style>

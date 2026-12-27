@@ -597,7 +597,7 @@ def index01(filein,fileout):
 <html>
 <head>
  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
- <title>IITS Koeln </title>
+ <title>Cologne Sanskrit Dictionaries | IITS Koeln</title>
  <link type="text/css" rel="stylesheet" href="/scans/awork/Cologne.css" />
 <script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
  <style>
@@ -672,8 +672,8 @@ https://www.sanskrit-lexicon.uni-koeln.de
 </body>
 </html>
 """.format(today)
- head = head.replace('<title>IITS Koeln </title>',
-                     '<title>IITS Koeln </title>\n' + og_meta_tags(len(pfxdict) - 1),
+ head = head.replace('<title>Cologne Sanskrit Dictionaries | IITS Koeln</title>',
+                     '<title>Cologne Sanskrit Dictionaries | IITS Koeln</title>\n' + og_meta_tags(len(pfxdict) - 1),
                      1)
  headlines = head.split('\r\n')
  taillines = tail.split('\r\n')
